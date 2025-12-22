@@ -1,7 +1,7 @@
 Для врт **25.12.x** который на apk 
 - т.к. не разрешено пока по умолчанию ставить сторонние пакеты.
 - выполните в терминале:
-`echo "echo "allow_untrusted = yes" >> /etc/apk/apk.conf`
+- `echo "echo "allow_untrusted = yes" >> /etc/apk/apk.conf`
 - соответственно выключить эту опцию, просто поменяйте yes на no , или
 - `sed -i '/allow_untrusted/d' /etc/apk/apk.conf 2>/dev/null || true`
 
