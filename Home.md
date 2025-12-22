@@ -3,7 +3,7 @@
 - выполните в терминале:
 `echo "echo "allow_untrusted = yes" >> /etc/apk/apk.conf`
 - соответственно выключить эту опцию, просто поменяйте yes на no , или
-`sed -i '/allow_untrusted/d' /etc/apk/apk.conf 2>/dev/null || true`
+- `sed -i '/allow_untrusted/d' /etc/apk/apk.conf 2>/dev/null || true`
 
 -----------------------------
 
