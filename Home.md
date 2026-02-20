@@ -3,7 +3,7 @@
 - вам придется каким-то образом закинуть файлы в папку /tmp/ на роутере (через прогу WinSCP)
 - и ставить пакеты командой `apk add --allow-untrusted /tmp/название_файла.apk`
 * Для примера:
-* apk add --allow-untrusted /tmp/kmod-amneziawg-6.12.66.2.0.9-r1.apk
+* ``apk add --allow-untrusted /tmp/kmod-amneziawg-6.12.66.2.0.9-r1.apk``
 * и т.п.
 -----------------------------
 
